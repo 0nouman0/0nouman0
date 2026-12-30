@@ -1,55 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Mohammed Nouman Ludhiya - AI/ML Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Mohammed Nouman Ludhiya - AI/ML Engineer, press start">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1026">
-        <animate attributeName="stop-color" values="#0b1026;#101a3a;#0b1026" dur="10s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="50%" stop-color="#12304a">
-        <animate attributeName="stop-color" values="#12304a;#1b2a5e;#12304a" dur="10s" repeatCount="indefinite"/>
-      </stop>
-      <stop offset="100%" stop-color="#0f2027">
-        <animate attributeName="stop-color" values="#0f2027;#14384a;#0f2027" dur="10s" repeatCount="indefinite"/>
-      </stop>
+      <stop offset="0%" stop-color="#070b1f"><animate attributeName="stop-color" values="#070b1f;#120b2e;#070b1f" dur="9s" repeatCount="indefinite"/></stop>
+      <stop offset="55%" stop-color="#10204a"><animate attributeName="stop-color" values="#10204a;#1b1050;#10204a" dur="9s" repeatCount="indefinite"/></stop>
+      <stop offset="100%" stop-color="#071826"><animate attributeName="stop-color" values="#071826;#0a2e3a;#071826" dur="9s" repeatCount="indefinite"/></stop>
     </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="50%" stop-color="#818cf8"/>
-      <stop offset="100%" stop-color="#2dd4bf"/>
-    </linearGradient>
-    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1"/>
+    <pattern id="px" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="none" stroke="#38bdf8" stroke-opacity="0.09"/>
     </pattern>
-    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="42"/>
-    </filter>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="40"/></filter>
   </defs>
-  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="24" fill="url(#grid)"/>
-  <circle cx="180" cy="70" r="110" fill="#38bdf8" opacity="0.34" filter="url(#blur)">
-    <animate attributeName="cy" values="70;105;70" dur="9s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.34;0.5;0.34" dur="9s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="1020" cy="250" r="130" fill="#818cf8" opacity="0.32" filter="url(#blur)">
-    <animate attributeName="cy" values="250;205;250" dur="11s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.32;0.52;0.32" dur="11s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="860" cy="55" r="80" fill="#2dd4bf" opacity="0.24" filter="url(#blur)">
-    <animate attributeName="cx" values="860;910;860" dur="13s" repeatCount="indefinite"/>
-  </circle>
-  <g fill="#e0f2fe">
-    <circle cx="120" cy="240" r="3" opacity="0.8"><animate attributeName="cy" values="240;205;240" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0.25;0.8" dur="7s" repeatCount="indefinite"/></circle>
-    <circle cx="300" cy="60" r="2.5" opacity="0.7"><animate attributeName="cy" values="60;95;60" dur="8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.7;0.2;0.7" dur="8s" repeatCount="indefinite"/></circle>
-    <circle cx="520" cy="270" r="2" opacity="0.6"><animate attributeName="cy" values="270;235;270" dur="6s" repeatCount="indefinite"/></circle>
-    <circle cx="720" cy="45" r="3" opacity="0.75"><animate attributeName="cy" values="45;80;45" dur="9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.75;0.25;0.75" dur="9s" repeatCount="indefinite"/></circle>
-    <circle cx="960" cy="150" r="2.5" opacity="0.7"><animate attributeName="cy" values="150;115;150" dur="7.5s" repeatCount="indefinite"/></circle>
-    <circle cx="1100" cy="80" r="2" opacity="0.6"><animate attributeName="cy" values="80;115;80" dur="8.5s" repeatCount="indefinite"/></circle>
+  <rect width="1200" height="340" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="22" fill="url(#px)"/>
+  <rect x="14" y="14" width="1172" height="312" rx="16" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="3"/>
+  <circle cx="150" cy="80" r="95" fill="#7c3aed" opacity="0.4" filter="url(#blur)"><animate attributeName="cy" values="80;115;80" dur="8s" repeatCount="indefinite"/></circle>
+  <circle cx="1050" cy="260" r="110" fill="#0891b2" opacity="0.4" filter="url(#blur)"><animate attributeName="cy" values="260;220;260" dur="10s" repeatCount="indefinite"/></circle>
+  <g fill="#facc15">
+    <circle cx="90" cy="290" r="6"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="290" r="6"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="190" cy="290" r="6"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="1010" cy="290" r="6"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="1060" cy="290" r="6"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="1110" cy="290" r="6"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" begin="0.4s" repeatCount="indefinite"/></circle>
   </g>
-  <rect x="0" y="0" width="1200" height="5" rx="2.5" fill="url(#accent)"/>
-  <text x="600" y="138" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="0.5" fill="#ffffff">Mohammed Nouman Ludhiya</text>
-  <text x="600" y="188" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" font-weight="500" letter-spacing="1.2" fill="#bae6fd">AI/ML Engineer &#183; LLM Applications &#183; RAG Systems &#183; Full-Stack AI Products</text>
-  <rect x="430" y="222" width="340" height="5" rx="2.5" fill="url(#accent)">
-    <animate attributeName="width" values="180;340;180" dur="5s" repeatCount="indefinite"/>
-    <animate attributeName="x" values="510;430;510" dur="5s" repeatCount="indefinite"/>
-  </rect>
-  <text x="600" y="268" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" letter-spacing="2.5" fill="#94a3b8">BENGALURU, INDIA</text>
+  <path d="M70 70 a26 26 0 1 0 18 44 L70 92 L52 114 a26 26 0 1 0 18-44z" fill="#facc15">
+    <animateTransform attributeName="transform" type="translate" values="0 0;34 0;0 0" dur="4s" repeatCount="indefinite"/>
+  </path>
+  <g>
+    <path d="M1064 96 v-22 a24 24 0 0 1 48 0 v22 l-12-10 -12 10 -12-10z" fill="#f472b6"/>
+    <circle cx="1080" cy="70" r="6" fill="#ffffff"/><circle cx="1098" cy="70" r="6" fill="#ffffff"/>
+    <circle cx="1082" cy="72" r="3" fill="#111827"/><circle cx="1100" cy="72" r="3" fill="#111827"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;-30 0;0 0" dur="5s" repeatCount="indefinite"/>
+  </g>
+  <text x="600" y="66" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="21" font-weight="700" letter-spacing="6" fill="#facc15">PRESS START<animate attributeName="opacity" values="1;0.15;1" dur="1.4s" repeatCount="indefinite"/></text>
+  <text x="600" y="138" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="#ffffff">Mohammed Nouman Ludhiya</text>
+  <text x="600" y="182" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="23" letter-spacing="1.5" fill="#7dd3fc">CLASS: AI/ML ENGINEER &#183; LEVEL 26</text>
+  <text x="600" y="216" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#cbd5e1">LLM Applications &#183; RAG Systems &#183; Full-Stack AI Products</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="15" font-weight="700">
+    <text x="330" y="262" fill="#fda4af">HP</text>
+    <rect x="372" y="248" width="190" height="16" rx="8" fill="#1e293b" stroke="#475569"/>
+    <rect x="374" y="250" width="160" height="12" rx="6" fill="#fb7185"><animate attributeName="width" values="120;170;120" dur="4s" repeatCount="indefinite"/></rect>
+    <text x="610" y="262" fill="#7dd3fc">XP</text>
+    <rect x="652" y="248" width="190" height="16" rx="8" fill="#1e293b" stroke="#475569"/>
+    <rect x="654" y="250" width="140" height="12" rx="6" fill="#38bdf8"><animate attributeName="width" values="90;180;90" dur="5s" repeatCount="indefinite"/></rect>
+  </g>
+  <text x="600" y="306" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="16" letter-spacing="3" fill="#94a3b8">BENGALURU, INDIA &#183; PLAYER ONE READY</text>
 </svg>
