@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Mohammed%20Nouman%20Ludhiya&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Engineer%20%C2%B7%20Bengaluru%2C%20India&descAlignY=58&descSize=18" width="100%"/>
+<img src="assets/header.svg" width="100%" alt="Mohammed Nouman Ludhiya - AI/ML Engineer"/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=AI%2FML+Engineer;LLM+Applications;RAG+Systems;Full-Stack+AI+Products" alt="Typing animation"/>
 <br/>
 <a href="https://linkedin.com/in/mohammed-nouman604"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -9,8 +9,6 @@
 <br/><br/>
 <img src="https://komarev.com/ghpvc/?username=0nouman0&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8,50:203a43,100:2c5364&height=4" width="100%"/>
 
 ## About
 - 2026 B.E. (AI & ML), Dayananda Sagar College of Engineering, Bengaluru
@@ -31,16 +29,15 @@
 | **Consent-Form Platform** | Full-stack forms with payments | Next.js · Supabase · Razorpay |
 | **Sweety Tracker** | Health tracker with auth, reports & Docker deployment | Express · PostgreSQL · React · Docker |
 
-<div align="center">
-<a href="https://github.com/0nouman0/archi-agent_-ai-architect"><img src="https://github-readme-stats.vercel.app/api/pin/?username=0nouman0&repo=archi-agent_-ai-architect&theme=tokyonight&hide_border=true" alt="Archi AI"/></a>
-<a href="https://github.com/0nouman0/consent-form"><img src="https://github-readme-stats.vercel.app/api/pin/?username=0nouman0&repo=consent-form&theme=tokyonight&hide_border=true" alt="Consent Form"/></a>
-<br/>
-<a href="https://github.com/0nouman0/agent-support"><img src="https://github-readme-stats.vercel.app/api/pin/?username=0nouman0&repo=agent-support&theme=tokyonight&hide_border=true" alt="Agent Support"/></a>
-<a href="https://github.com/0nouman0/kroolo-jarvis"><img src="https://github-readme-stats.vercel.app/api/pin/?username=0nouman0&repo=kroolo-jarvis&theme=tokyonight&hide_border=true" alt="Kroolo Jarvis"/></a>
-<br/>
-<a href="https://github.com/0nouman0/silc-copilot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=0nouman0&repo=silc-copilot&theme=tokyonight&hide_border=true" alt="SILC Copilot"/></a>
-<a href="https://github.com/0nouman0/smart-study-ally"><img src="https://github-readme-stats.vercel.app/api/pin/?username=0nouman0&repo=smart-study-ally&theme=tokyonight&hide_border=true" alt="Smart Study Ally"/></a>
-</div>
+### Project repositories
+| Repository | Description | Badges |
+|---|---|---|
+| [**archi-agent_-ai-architect**](https://github.com/0nouman0/archi-agent_-ai-architect) | Archi AI — multi-agent AI architect with cost-aware LLM routing | <img src="https://img.shields.io/github/languages/top/0nouman0/archi-agent_-ai-architect?style=flat-square"/> <img src="https://img.shields.io/github/stars/0nouman0/archi-agent_-ai-architect?style=flat-square"/> <img src="https://img.shields.io/github/forks/0nouman0/archi-agent_-ai-architect?style=flat-square"/> <img src="https://img.shields.io/github/last-commit/0nouman0/archi-agent_-ai-architect?style=flat-square"/> |
+| [**agent-support**](https://github.com/0nouman0/agent-support) | AI support agent application built with TypeScript and Gemini | <img src="https://img.shields.io/github/languages/top/0nouman0/agent-support?style=flat-square"/> <img src="https://img.shields.io/github/stars/0nouman0/agent-support?style=flat-square"/> <img src="https://img.shields.io/github/forks/0nouman0/agent-support?style=flat-square"/> <img src="https://img.shields.io/github/last-commit/0nouman0/agent-support?style=flat-square"/> |
+| [**consent-form**](https://github.com/0nouman0/consent-form) | Consent-form platform with Next.js, Supabase and Razorpay payments | <img src="https://img.shields.io/github/languages/top/0nouman0/consent-form?style=flat-square"/> <img src="https://img.shields.io/github/stars/0nouman0/consent-form?style=flat-square"/> <img src="https://img.shields.io/github/forks/0nouman0/consent-form?style=flat-square"/> <img src="https://img.shields.io/github/last-commit/0nouman0/consent-form?style=flat-square"/> |
+| [**kroolo-jarvis**](https://github.com/0nouman0/kroolo-jarvis) | Kroolo Jarvis — AI assistant project | <img src="https://img.shields.io/github/languages/top/0nouman0/kroolo-jarvis?style=flat-square"/> <img src="https://img.shields.io/github/stars/0nouman0/kroolo-jarvis?style=flat-square"/> <img src="https://img.shields.io/github/forks/0nouman0/kroolo-jarvis?style=flat-square"/> <img src="https://img.shields.io/github/last-commit/0nouman0/kroolo-jarvis?style=flat-square"/> |
+| [**silc-copilot**](https://github.com/0nouman0/silc-copilot) | SILC Copilot — copilot-style AI assistant project | <img src="https://img.shields.io/github/languages/top/0nouman0/silc-copilot?style=flat-square"/> <img src="https://img.shields.io/github/stars/0nouman0/silc-copilot?style=flat-square"/> <img src="https://img.shields.io/github/forks/0nouman0/silc-copilot?style=flat-square"/> <img src="https://img.shields.io/github/last-commit/0nouman0/silc-copilot?style=flat-square"/> |
+| [**smart-study-ally**](https://github.com/0nouman0/smart-study-ally) | Smart Study Ally — AI study companion project | <img src="https://img.shields.io/github/languages/top/0nouman0/smart-study-ally?style=flat-square"/> <img src="https://img.shields.io/github/stars/0nouman0/smart-study-ally?style=flat-square"/> <img src="https://img.shields.io/github/forks/0nouman0/smart-study-ally?style=flat-square"/> <img src="https://img.shields.io/github/last-commit/0nouman0/smart-study-ally?style=flat-square"/> |
 
 ## Tech stack
 <div align="center">
@@ -65,24 +62,10 @@
 ## Open to work
 AI/ML · Generative AI · Full Stack · SDE roles in **Bengaluru** — available immediately. Reach me: **mohammednouman604@gmail.com**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2c5364,50:203a43,100:38BDF8&height=4" width="100%"/>
-
 ## GitHub stats
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=0nouman0&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub trophies"/>
-</div>
-
-<table align="center">
-<tr>
-<td><img src="https://github-readme-stats.vercel.app/api?username=0nouman0&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/></td>
-<td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=0nouman0&layout=donut&theme=tokyonight&hide_border=true" alt="Top languages"/></td>
-</tr>
-<tr>
-<td colspan="2" align="center"><img src="https://streak-stats.demolab.com/?user=0nouman0&theme=tokyonight&hide_border=true" alt="GitHub streak"/></td>
-</tr>
-</table>
-
-<div align="center">
+<img src="https://streak-stats.demolab.com/?user=0nouman0&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<br/>
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=0nouman0&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph"/>
 </div>
 
@@ -100,6 +83,5 @@ AI/ML · Generative AI · Full Stack · SDE roles in **Bengaluru** — available
 </div>
 
 <div align="center">
-<b>Thanks for visiting</b>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
+<img src="assets/footer.svg" width="100%" alt="Thanks for visiting"/>
 </div>
