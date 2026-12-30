@@ -7,7 +7,7 @@
 <img src="https://img.shields.io/badge/Bengaluru-India-2ea44f?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Open%20to%20Work-AI%2FML%20%C2%B7%20GenAI%20%C2%B7%20Full%20Stack-blueviolet?style=for-the-badge"/>
 <br/><br/>
-<img src="https://komarev.com/ghpvc/?username=0nouman0&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=0nouman0&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/> <img src="https://img.shields.io/github/followers/0nouman0?label=Followers&style=flat&color=38bdf8"/> <img src="https://img.shields.io/github/stars/0nouman0?affiliations=OWNER&label=Stars&style=flat&color=818cf8"/>
 </div>
 
 ## About
@@ -62,7 +62,7 @@
 ## Open to work
 AI/ML · Generative AI · Full Stack · SDE roles in **Bengaluru** — available immediately. Reach me: **mohammednouman604@gmail.com**
 
-## GitHub stats
+<h2>Recent activity</h2><!--START_SECTION:activity--><!--END_SECTION:activity--><h2>GitHub stats</h2>
 <div align="center">
 <img src="https://streak-stats.demolab.com/?user=0nouman0&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 <br/>
