@@ -62,11 +62,21 @@
 ## Open to work
 AI/ML · Generative AI · Full Stack · SDE roles in **Bengaluru** — available immediately. Reach me: **mohammednouman604@gmail.com**
 
-<h2>Recent activity</h2><!--START_SECTION:activity--><!--END_SECTION:activity--><h2>GitHub stats</h2>
+## Recent activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+## GitHub stats
 <div align="center">
 <img src="https://streak-stats.demolab.com/?user=0nouman0&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 <br/>
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=0nouman0&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity graph"/>
+</div>
+
+## 3D contribution graph
+<div align="center">
+<img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
 </div>
 
 ## Contribution snake
